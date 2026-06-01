@@ -1,0 +1,16 @@
+{
+    "name": "fs31/web",
+    "description": "PHP Native Project",
+    "type": "project",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Reinhart Jens Robert"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {
+        "phpoffice/phpspreadsheet": "^5.3",
+        "mpdf/mpdf": "^8.0"
+    }
+}
